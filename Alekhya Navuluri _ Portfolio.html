@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alekhya Navuluri | Portfolio</title>
+  <link rel="stylesheet" href="./Alekhya Navuluri _ Portfolio_files/style.css">
+</head>
+<body>
+  <canvas id="bgCanvas" width="1358" height="612" style="width: 1358px; height: 612px;"></canvas>
+
+  <header>
+    <h1 class="gsap-fade" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">Alekhya Navuluri</h1>
+    <p class="gsap-fade" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">Computer Science Student | Software Developer</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="http://127.0.0.1:5500/index.html#about">About</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html#skills">Skills</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html#projects">Projects</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html#certs">Certifications</a></li>
+      <li><a href="http://127.0.0.1:5500/index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="gsap-slide" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+    <h2>About Me</h2>
+    <p>Motivated Computer Science student with a passion for software development. Currently pursuing B.Tech at GITAM Institute of Technology with a CGPA of 8.59.</p>
+  </section>
+
+  <section id="skills" class="gsap-slide" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Languages: C, Python, Java</li>
+      <li>Frontend: HTML, CSS, JavaScript, Bootstrap, Angular</li>
+      <li>Backend: Django, Flask, REST API</li>
+      <li>Databases: MySQL, MongoDB</li>
+      <li>Security: Ethical Hacking Basics</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="gsap-slide" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>PyQuiz Master:</strong> Interactive Python quiz game with category-based questions.</li>
+      <li><strong>CampusConnect DB:</strong> SQL-based student and faculty database system.</li>
+    </ul>
+  </section>
+
+  <section id="certs" class="gsap-slide" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+    <h2>Certifications</h2>
+    <ul>
+      <li><a href="https://cert.devtown.in/verify/mtAs8v61">Core Concept of Java</a></li>
+      <li><a href="https://cert.devtown.in/verify/7tnMLoXP">Cyber Security</a></li>
+      <li><a href="https://www.coursera.org/account/accomplishments/verify/QGAENV4BZYZF">Python Data Structures - Coursera</a></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="gsap-slide" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:n.alekhya2004@gmail.com">n.alekhya2004@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/alekhya-navuluri-95611925a">Profile</a></p>
+  </section>
+
+  <script src="./Alekhya Navuluri _ Portfolio_files/gsap.min.js.download"></script>
+  <script src="./Alekhya Navuluri _ Portfolio_files/three.min.js.download"></script>
+  <script src="./Alekhya Navuluri _ Portfolio_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
